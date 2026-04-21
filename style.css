@@ -1,0 +1,778 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.nav {
+    display: inline-block;
+    width: 4.5%;
+    
+
+}
+
+header>ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+
+
+}
+
+header {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    
+
+}
+
+.nav-logo {
+    width: 20%;
+    vertical-align: middle;
+}
+
+.nav-logo img {
+    width: 66.81px;
+    height: 79.38px;
+}
+
+.nav-link {
+    font-size: 13px;
+    color: black;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+#sec01 {
+    height: 105vh;
+    background-image: url(header-bg.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+#textoCabecalho {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.texto {
+    position: relative;
+    left: 75px;
+    color: white;
+    width: 445px;
+    height: 108px;
+    font: 72px "Playfair Display", serif;
+    letter-spacing: 10.8px;
+
+}
+
+.subtexto {
+
+    color: white;
+    font: 18px "Playfair Display", serif;
+    letter-spacing: 10.8px;
+    font-weight: 500;
+    margin: 0px 0px 16px;
+    padding: 8px 0px 0px;
+    font-family: "Roboto Serif", serif;
+}
+
+hr {
+    margin: 16px 0px;
+}
+
+#botaotable {
+    text-transform: uppercase;
+    background: url(book-table-bg.png);
+    font-size: 13px;
+    position: fixed;
+    line-height: 180px;
+    right: 0;
+    top: 43%;
+    color: white;
+    width: 92px;
+    height: 180px;
+}
+
+#botaotable span {
+    text-transform: uppercase;
+    transform: rotate(270deg);
+    display: inline-block;
+    transition: 0.4s ease;
+    right: -0%;
+    position: fixed;
+    transition: 0.4s ease;
+    color: white;
+}
+
+#botaomenu span:hover {
+    transform: rotate(90deg);
+    display: inline-block;
+    transition: 0.4 ease;
+    left: -0%;
+    position: fixed;
+    transition: 0.4s ease;
+    color: black
+}
+
+#botaomenu {
+    text-transform: uppercase;
+    background: url(seemenu.png);
+    font-size: 13px;
+    position: fixed;
+    line-height: 180px;
+    left: 0;
+    top: 43%;
+    color: black;
+    width: 92px;
+    height: 180px;
+}
+
+#botaomenu span {
+    transform: rotate(90deg);
+    display: inline-block;
+    transition: 0.4 ease;
+    left: -0%;
+    position: fixed;
+    transition: 0.4s ease;
+    color: black
+}
+
+#botaomenu span:hover {
+    transform: rotate(0deg);
+    transition: 0.4s ease;
+    color: #AD9966;
+
+}
+
+#sec02 {
+    width: 100%;
+    padding: 0px 0px;
+}
+
+#daymenu {
+    max-width: 1140px;
+    margin: 0px auto;
+    text-align: center;
+}
+
+#esquerdo {
+    position: relative;
+    top: 30px;
+    text-align: left;
+    width: 475px;
+    height: 516px;
+    padding: 0px 55px 30px 0px;
+}
+
+#principal {
+    color: black;
+    font: 48px "Playfair Display", serif;
+    margin: 0px 0px 20px;
+    width: 390px;
+    height: 216px;
+    letter-spacing: 7.2px;
+    line-height: 1.3;
+}
+
+#secundario {
+    display: block;
+    color: #777777;
+    font: 15px 'Roboto', sans-serif;
+    margin: 0px 0px 50px;
+    line-height: 1.8;
+}
+
+#vermenu a {
+    text-decoration: none;
+    color: white;
+}
+
+#vermenu:hover a {
+    text-decoration: none;
+    color: #AD9966;
+}
+
+#vermenu {
+
+    color: white;
+    width: 197.63px;
+    height: 50px;
+    background: #AD9966;
+    border-color: #AD9966;
+    padding: 0px 30px;
+    text-align: center;
+    transition: 0.4s ease;
+    border: 1px solid #AD9966;
+}
+
+#vermenu:hover {
+    transition: 0.4s ease;
+    color: #AD9966;
+    background-color: white;
+}
+
+#menuesquerdo,
+#direito {
+    display: inline-block;
+    vertical-align: middle;
+    margin: auto;
+}
+
+#direito {
+    width: 635px;
+    height: 1020px;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    background: #faf5f0;
+    padding: 120px 0px;
+}
+
+#divdireita {
+    background-size: cover;
+    background-position: center;
+    padding: 0px 15px;
+    text-align: center;
+    background: #faf5f0;
+}
+
+#titulo {
+    margin-bottom: 80px;
+}
+
+#titulodireito {
+    color: black;
+    font: 21px "Playfair Display", serif;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: -15px;
+}
+
+#menudireito {
+    border: none;
+    height: 1px;
+    width: 140px;
+    background-color: rgba(0, 0, 0, 0.2);
+    margin: 20px auto 50px;
+}
+
+.nome,
+.separacao,
+.preco {
+    color: black;
+}
+
+li {
+    color: #777777;
+}
+
+#sec03 {
+    width: 60%;
+    margin: auto;
+    padding: 240px 0 90px;
+}
+
+#g1jpn {
+
+    display: inline-block;
+    position: relative;
+    top: -350px;
+    left: -48px;
+    transition: 0.4s ease-in-out;
+}
+
+#g2jpn {
+    display: inline-block;
+    position: relative;
+    top: -320px;
+    left: 50px;
+    transition: 0.4s ease-in-out;
+}
+
+#g3jpn {
+    display: inline-block;
+    position:relative;
+    top: -800px;
+    left: 75px;
+    transition: 0.4s ease-in-out;
+}
+
+#g4jpn {
+    display: inline-block;
+    position: relative;
+    top: -770px;
+    right: -535px;
+    transition: 0.4s ease-in-out;
+}
+
+.g1jpn:hover,
+.g2jpn:hover,
+.g3jpn:hover,
+.g4jpn:hover {
+    transform: scale(1.06);
+    transition: 0.4s ease-in-out
+}
+
+#sec04 {
+    position: absolute;
+    bottom: -3600px;
+    left: 290px;
+    display: inline-block;
+}
+
+
+#descricaoform {
+    position: absolute;
+    top: 110px;
+    letter-spacing: 2px;
+    right: -200px;
+}
+
+input {
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+#formsescript {
+    position: absolute;
+    vertical-align: middle;
+    margin: auto;
+    text-align: center;
+    left: -235px;
+}
+
+#formulario {
+    width: 665px;
+    height: 900px;
+    padding: 120px 50px 240px;
+    background: #faf5f0;
+}
+
+#itensformulario {
+    margin: 0px 0px 20px;
+    padding: 0px 15px;
+    text-align: left;
+}
+
+#itensform input,
+#itensform textarea {
+    margin-bottom: 15px;
+}
+
+#botaoformulario {
+    margin: 0px 0px 20px;
+    padding: 0px 15px;
+    text-align: right;
+}
+
+#nome,
+#contato,
+#email,
+#telefone {
+    width: 535px;
+    height: 38px;
+    padding: 8px 12px;
+}
+
+
+#data,
+#convidados {
+    margin-right: 25px;
+}
+
+#data,
+#horario,
+#convidados,
+#budget {
+    width: 252.5px;
+    height: 38px;
+    padding: 8px 12px;
+
+}
+
+#postmessage {
+    width: 535px;
+    height: 150px;
+    padding: 8px 12px;
+}
+
+
+#mensagem {
+    width: 530px;
+    min-width: 530px;
+    max-width: 530px;
+    height: 150px;
+    max-height: none;
+
+
+}
+
+
+#enviar a {
+    text-decoration: none;
+    color: white;
+}
+
+#enviar:hover a {
+    text-decoration: none;
+    color: #AD9966;
+}
+
+#enviar {
+    width: 191.91px;
+    height: 50px;
+    margin: 30px 0px 0px;
+    padding: 0px 30px;
+    transition: 0.4s ease;
+    background: black;
+    color: white;
+    border: 1px solid;
+    font-family: "Playfair Display", serif;
+}
+
+#enviar:hover {
+    transition: 0.4s ease;
+    background: transparent;
+    color: #AD9966;
+    border: 1px solid;
+}
+
+#sendrequest,
+#sendrequest a {
+    cursor: pointer;
+}
+
+#formblock,
+#descdireita {
+    display: inline-block;
+}
+
+#descdireita {
+    width: 380px;
+    height: 712px;
+    display: inline-block;
+    margin: 0px 0px 0px 95px;
+    padding: 0px 15px;
+    margin-top: 120px;
+    text-align: left;
+}
+
+#book {
+    color: black;
+    font: 48px "Playfair Display", serif;
+    margin: 0px 0px 20px;
+    letter-spacing: 7.2px;
+    line-height: 1.3;
+}
+
+#subdesc {
+    color: #777777;
+    line-height: 1.7;
+}
+
+#sec04 {
+    height: 900px;
+    width: 900px;
+
+}
+
+#chefs {
+    position: absolute;
+
+    letter-spacing: 5px;
+    font: 48px "Playfair Display", serif;
+    top: 1000px;
+}
+
+#descchef {
+    position: absolute;
+    top: 1150px;
+    color: #777777;
+    letter-spacing: 1px;
+}
+
+
+#assinatura {
+    position: absolute;
+    width: 300px;
+    height: 150px;
+    background-image: url(signature.png);
+    background-repeat: no-repeat;
+    background-position: top;
+    top: 1380px;
+    left: -50px;
+}
+
+#fotochef {
+    position: relative;
+    height: 675px;
+    width: 530px;
+    right: -600px;
+    top: 800px;
+    background-image: url(chefs-quotes.jpg);
+}
+
+#maincourse {
+    position: absolute;
+    height: 500px;
+    width: 1250px;
+    left: -55px;
+    top: 1550px;
+    background-image: url(callaction-bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#maincoursetxt {
+    position: relative;
+
+    height: 150px;
+    width: 500px;
+    background-color: rgb(255, 255, 255);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    opacity: 0.9;
+
+}
+
+#sec04txt {
+    font: 21px "Playfair Display", serif;
+    top: 25px;
+    font-size: 21px;
+    font-style: italic;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+#linha {
+    width: 120px;
+    height: 1px;
+    color: rgb(0 0 0 / 20%);
+    position: absolute;
+    top: 50px;
+    left: 190px;
+
+}
+
+
+#subtxt04 {
+    color: #5d5a5a;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+    position: relative;
+    top: -5px;
+}
+
+#ultimasec {
+    position: absolute;
+    height: 400px;
+    width: 400px;
+    top: 5700px;
+
+
+}
+
+#fotofinalesquerdo {
+    position: relative;
+    height: 700px;
+    width: 500px;
+    background-color: #E8E8EE;
+    top: -20px;
+    left: 300px;
+}
+
+#titulofinal {
+    position: absolute;
+    right: -900px;
+    font: 48px "Playfair Display", serif;
+    top: 2px;
+    letter-spacing: 4px;
+    display: inline-block;
+
+
+}
+
+#endereco {
+    position: absolute;
+    color: #777777;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+    position: relative;
+    height: 120px;
+    width: 380px;
+    right: -940px;
+    top: -480px;
+    display: inline-block;
+
+}
+
+#tel {
+    position: absolute;
+    color: #777777;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+    position: relative;
+    height: 150px;
+    width: 380px;
+    right: -940px;
+    top: -480px;
+    display: inline-block;
+
+}
+
+#emailcontact {
+    position: absolute;
+    color: #777777;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+    position: relative;
+    height: 150px;
+    width: 380px;
+    right: -940px;
+    top: -480px;
+    display: inline-block;
+}
+
+
+
+#rodape{
+    position: relative;
+    background: #04091e;
+    color: #777;
+    padding: 100px 0 30px;
+    bottom:  -5250px;
+    top: 2300px;
+    z-index: -1;
+}
+
+.conteudo{
+    width: 1140px;
+    margin: auto;
+    text-align: left;
+}
+
+.col{
+    display: inline-block;
+    vertical-align: top;
+    width: 18%;
+    margin-right: 2%;
+}
+
+.col h4{
+    color: white;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.col p{
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.col p:hover{
+    color: #AD9966;
+}
+
+.newsletter .input-box{
+    margin-top: 15px;
+}
+
+.newsletter input{
+    width: 180px;
+    height: 40px;
+    border: none;
+    padding: 0 10px;
+    outline: none;
+}
+
+.newsletter button{
+    height: 40px;
+    width: 40px;
+    background: #AD9966;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.rodapebotao{
+    width: 1140px;
+    margin: 50px auto 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+#about{
+    padding: 100px 0;
+}
+
+.about-container{
+    max-width: 1140px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.about-img img{
+    width: 100%;
+    max-width: 500px;
+}
+
+.about-text{
+    max-width: 500px;
+}
+
+.about-text h1{
+    font: 48px "Playfair Display", serif;
+    letter-spacing: 8px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.about-text p{
+    color: #777;
+    line-height: 1.7;
+}
+
+#chefimg1,#chefscriptandsignature{
+    display: inline-block;
+}
+#chefimg1{
+    padding: 0px 15px;
+    margin: 0px 0px 0px 95px;
+    position: relative;
+    top: 30px;
+    left: 300px;
+}
